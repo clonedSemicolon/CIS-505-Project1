@@ -1,0 +1,481 @@
+Case 1:
+Input: 
+Longest palindromic substring: 0 
+Total mirror hits: 0
+Total radius expansions: 0
+p array: 0 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+
+Case 2:
+Input: a
+Longest palindromic substring: 1 a
+Total mirror hits: 0
+Total radius expansions: 1
+p array: 0 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+
+Case 3:
+Input: ab
+Longest palindromic substring: 1 a
+Total mirror hits: 0
+Total radius expansions: 2
+p array: 0 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, b, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+
+Case 4:
+Input: aa
+Longest palindromic substring: 2 aa
+Total mirror hits: 1
+Total radius expansions: 3
+p array: 0 0 1 2 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 2, 2, 1, 5
+4, a, 1, 2, 1, 0, 1, 1, 5
+5, #, 0, -1, 0, 0, 0, 1, 5
+
+Case 5:
+Input: aba
+Longest palindromic substring: 3 aba
+Total mirror hits: 2
+Total radius expansions: 4
+p array: 0 0 1 0 3 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, b, 0, -1, 0, 3, 3, 1, 7
+5, #, 1, 3, 0, 0, 0, 1, 7
+6, a, 1, 2, 1, 0, 1, 1, 7
+7, #, 0, -1, 0, 0, 0, 1, 7
+
+Case 6:
+Input: abba
+Longest palindromic substring: 4 abba
+Total mirror hits: 3
+Total radius expansions: 6
+p array: 0 0 1 0 1 4 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, b, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 4, 4, 1, 9
+6, b, 1, 4, 1, 0, 1, 1, 9
+7, #, 1, 3, 0, 0, 0, 1, 9
+8, a, 1, 2, 1, 0, 1, 1, 9
+9, #, 0, -1, 0, 0, 0, 1, 9
+
+Case 7:
+Input: abcde
+Longest palindromic substring: 1 a
+Total mirror hits: 0
+Total radius expansions: 5
+p array: 0 0 1 0 1 0 1 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, b, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+6, c, 0, -1, 0, 1, 1, 5, 7
+7, #, 0, -1, 0, 0, 0, 5, 7
+8, d, 0, -1, 0, 1, 1, 7, 9
+9, #, 0, -1, 0, 0, 0, 7, 9
+10, e, 0, -1, 0, 1, 1, 9, 11
+11, #, 0, -1, 0, 0, 0, 9, 11
+
+Case 8:
+Input: aaaa
+Longest palindromic substring: 4 aaaa
+Total mirror hits: 5
+Total radius expansions: 7
+p array: 0 0 1 2 3 4 3 2 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 2, 2, 1, 5
+4, a, 1, 2, 1, 2, 3, 1, 7
+5, #, 1, 3, 2, 2, 4, 1, 9
+6, a, 1, 4, 3, 0, 3, 1, 9
+7, #, 1, 3, 2, 0, 2, 1, 9
+8, a, 1, 2, 1, 0, 1, 1, 9
+9, #, 0, -1, 0, 0, 0, 1, 9
+
+Case 9:
+Input: racecar
+Longest palindromic substring: 7 racecar
+Total mirror hits: 6
+Total radius expansions: 10
+p array: 0 0 1 0 1 0 1 0 7 0 1 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, r, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, a, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+6, c, 0, -1, 0, 1, 1, 5, 7
+7, #, 0, -1, 0, 0, 0, 5, 7
+8, e, 0, -1, 0, 7, 7, 1, 15
+9, #, 1, 7, 0, 0, 0, 1, 15
+10, c, 1, 6, 1, 0, 1, 1, 15
+11, #, 1, 5, 0, 0, 0, 1, 15
+12, a, 1, 4, 1, 0, 1, 1, 15
+13, #, 1, 3, 0, 0, 0, 1, 15
+14, r, 1, 2, 1, 0, 1, 1, 15
+15, #, 0, -1, 0, 0, 0, 1, 15
+
+Case 10:
+Input: cabbae
+Longest palindromic substring: 4 abba
+Total mirror hits: 3
+Total radius expansions: 8
+p array: 0 0 1 0 1 0 1 4 1 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, c, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, a, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+6, b, 0, -1, 0, 1, 1, 5, 7
+7, #, 0, -1, 0, 4, 4, 3, 11
+8, b, 1, 6, 1, 0, 1, 3, 11
+9, #, 1, 5, 0, 0, 0, 3, 11
+10, a, 1, 4, 1, 0, 1, 3, 11
+11, #, 0, -1, 0, 0, 0, 3, 11
+12, e, 0, -1, 0, 1, 1, 11, 13
+13, #, 0, -1, 0, 0, 0, 11, 13
+
+Case 11:
+Input: babad
+Longest palindromic substring: 3 bab
+Total mirror hits: 4
+Total radius expansions: 7
+p array: 0 0 1 0 3 0 3 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, b, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, a, 0, -1, 0, 3, 3, 1, 7
+5, #, 1, 3, 0, 0, 0, 1, 7
+6, b, 1, 2, 1, 2, 3, 3, 9
+7, #, 1, 5, 0, 0, 0, 3, 9
+8, a, 1, 4, 1, 0, 1, 3, 9
+9, #, 0, -1, 0, 0, 0, 3, 9
+10, d, 0, -1, 0, 1, 1, 9, 11
+11, #, 0, -1, 0, 0, 0, 9, 11
+
+Case 12:
+Input: cbbd
+Longest palindromic substring: 2 bb
+Total mirror hits: 1
+Total radius expansions: 5
+p array: 0 0 1 0 1 2 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, c, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, b, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 2, 2, 3, 7
+6, b, 1, 4, 1, 0, 1, 3, 7
+7, #, 0, -1, 0, 0, 0, 3, 7
+8, d, 0, -1, 0, 1, 1, 7, 9
+9, #, 0, -1, 0, 0, 0, 7, 9
+
+Case 13:
+Input: abacdfgdcaba
+Longest palindromic substring: 3 aba
+Total mirror hits: 4
+Total radius expansions: 14
+p array: 0 0 1 0 3 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 3 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, b, 0, -1, 0, 3, 3, 1, 7
+5, #, 1, 3, 0, 0, 0, 1, 7
+6, a, 1, 2, 1, 0, 1, 1, 7
+7, #, 0, -1, 0, 0, 0, 1, 7
+8, c, 0, -1, 0, 1, 1, 7, 9
+9, #, 0, -1, 0, 0, 0, 7, 9
+10, d, 0, -1, 0, 1, 1, 9, 11
+11, #, 0, -1, 0, 0, 0, 9, 11
+12, f, 0, -1, 0, 1, 1, 11, 13
+13, #, 0, -1, 0, 0, 0, 11, 13
+14, g, 0, -1, 0, 1, 1, 13, 15
+15, #, 0, -1, 0, 0, 0, 13, 15
+16, d, 0, -1, 0, 1, 1, 15, 17
+17, #, 0, -1, 0, 0, 0, 15, 17
+18, c, 0, -1, 0, 1, 1, 17, 19
+19, #, 0, -1, 0, 0, 0, 17, 19
+20, a, 0, -1, 0, 1, 1, 19, 21
+21, #, 0, -1, 0, 0, 0, 19, 21
+22, b, 0, -1, 0, 3, 3, 19, 25
+23, #, 1, 21, 0, 0, 0, 19, 25
+24, a, 1, 20, 1, 0, 1, 19, 25
+25, #, 0, -1, 0, 0, 0, 19, 25
+
+Case 14:
+Input: forgeeksskeegfor
+Longest palindromic substring: 10 geeksskeeg
+Total mirror hits: 10
+Total radius expansions: 22
+p array: 0 0 1 0 1 0 1 0 1 0 1 2 1 0 1 0 1 10 1 0 1 0 1 2 1 0 1 0 1 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, f, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, o, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+6, r, 0, -1, 0, 1, 1, 5, 7
+7, #, 0, -1, 0, 0, 0, 5, 7
+8, g, 0, -1, 0, 1, 1, 7, 9
+9, #, 0, -1, 0, 0, 0, 7, 9
+10, e, 0, -1, 0, 1, 1, 9, 11
+11, #, 0, -1, 0, 2, 2, 9, 13
+12, e, 1, 10, 1, 0, 1, 9, 13
+13, #, 0, -1, 0, 0, 0, 9, 13
+14, k, 0, -1, 0, 1, 1, 13, 15
+15, #, 0, -1, 0, 0, 0, 13, 15
+16, s, 0, -1, 0, 1, 1, 15, 17
+17, #, 0, -1, 0, 10, 10, 7, 27
+18, s, 1, 16, 1, 0, 1, 7, 27
+19, #, 1, 15, 0, 0, 0, 7, 27
+20, k, 1, 14, 1, 0, 1, 7, 27
+21, #, 1, 13, 0, 0, 0, 7, 27
+22, e, 1, 12, 1, 0, 1, 7, 27
+23, #, 1, 11, 2, 0, 2, 7, 27
+24, e, 1, 10, 1, 0, 1, 7, 27
+25, #, 1, 9, 0, 0, 0, 7, 27
+26, g, 1, 8, 1, 0, 1, 7, 27
+27, #, 0, -1, 0, 0, 0, 7, 27
+28, f, 0, -1, 0, 1, 1, 27, 29
+29, #, 0, -1, 0, 0, 0, 27, 29
+30, o, 0, -1, 0, 1, 1, 29, 31
+31, #, 0, -1, 0, 0, 0, 29, 31
+32, r, 0, -1, 0, 1, 1, 31, 33
+33, #, 0, -1, 0, 0, 0, 31, 33
+
+Case 15:
+Input: abcdedcxy
+Longest palindromic substring: 5 cdedc
+Total mirror hits: 4
+Total radius expansions: 11
+p array: 0 0 1 0 1 0 1 0 1 0 5 0 1 0 1 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, b, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+6, c, 0, -1, 0, 1, 1, 5, 7
+7, #, 0, -1, 0, 0, 0, 5, 7
+8, d, 0, -1, 0, 1, 1, 7, 9
+9, #, 0, -1, 0, 0, 0, 7, 9
+10, e, 0, -1, 0, 5, 5, 5, 15
+11, #, 1, 9, 0, 0, 0, 5, 15
+12, d, 1, 8, 1, 0, 1, 5, 15
+13, #, 1, 7, 0, 0, 0, 5, 15
+14, c, 1, 6, 1, 0, 1, 5, 15
+15, #, 0, -1, 0, 0, 0, 5, 15
+16, x, 0, -1, 0, 1, 1, 15, 17
+17, #, 0, -1, 0, 0, 0, 15, 17
+18, y, 0, -1, 0, 1, 1, 17, 19
+19, #, 0, -1, 0, 0, 0, 17, 19
+
+Case 16:
+Input: xycdedcba
+Longest palindromic substring: 5 cdedc
+Total mirror hits: 4
+Total radius expansions: 11
+p array: 0 0 1 0 1 0 1 0 1 0 5 0 1 0 1 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, x, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, y, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+6, c, 0, -1, 0, 1, 1, 5, 7
+7, #, 0, -1, 0, 0, 0, 5, 7
+8, d, 0, -1, 0, 1, 1, 7, 9
+9, #, 0, -1, 0, 0, 0, 7, 9
+10, e, 0, -1, 0, 5, 5, 5, 15
+11, #, 1, 9, 0, 0, 0, 5, 15
+12, d, 1, 8, 1, 0, 1, 5, 15
+13, #, 1, 7, 0, 0, 0, 5, 15
+14, c, 1, 6, 1, 0, 1, 5, 15
+15, #, 0, -1, 0, 0, 0, 5, 15
+16, b, 0, -1, 0, 1, 1, 15, 17
+17, #, 0, -1, 0, 0, 0, 15, 17
+18, a, 0, -1, 0, 1, 1, 17, 19
+19, #, 0, -1, 0, 0, 0, 17, 19
+
+Case 17:
+Input: abcba\;xyz\;abccba
+Longest palindromic substring: 6 abccba
+Total mirror hits: 9
+Total radius expansions: 23
+p array: 0 0 1 0 1 0 5 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 6 1 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, b, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+6, c, 0, -1, 0, 5, 5, 1, 11
+7, #, 1, 5, 0, 0, 0, 1, 11
+8, b, 1, 4, 1, 0, 1, 1, 11
+9, #, 1, 3, 0, 0, 0, 1, 11
+10, a, 1, 2, 1, 0, 1, 1, 11
+11, #, 0, -1, 0, 0, 0, 1, 11
+12, \, 0, -1, 0, 1, 1, 11, 13
+13, #, 0, -1, 0, 0, 0, 11, 13
+14, ;, 0, -1, 0, 1, 1, 13, 15
+15, #, 0, -1, 0, 0, 0, 13, 15
+16, x, 0, -1, 0, 1, 1, 15, 17
+17, #, 0, -1, 0, 0, 0, 15, 17
+18, y, 0, -1, 0, 1, 1, 17, 19
+19, #, 0, -1, 0, 0, 0, 17, 19
+20, z, 0, -1, 0, 1, 1, 19, 21
+21, #, 0, -1, 0, 0, 0, 19, 21
+22, \, 0, -1, 0, 1, 1, 21, 23
+23, #, 0, -1, 0, 0, 0, 21, 23
+24, ;, 0, -1, 0, 1, 1, 23, 25
+25, #, 0, -1, 0, 0, 0, 23, 25
+26, a, 0, -1, 0, 1, 1, 25, 27
+27, #, 0, -1, 0, 0, 0, 25, 27
+28, b, 0, -1, 0, 1, 1, 27, 29
+29, #, 0, -1, 0, 0, 0, 27, 29
+30, c, 0, -1, 0, 1, 1, 29, 31
+31, #, 0, -1, 0, 6, 6, 25, 37
+32, c, 1, 30, 1, 0, 1, 25, 37
+33, #, 1, 29, 0, 0, 0, 25, 37
+34, b, 1, 28, 1, 0, 1, 25, 37
+35, #, 1, 27, 0, 0, 0, 25, 37
+36, a, 1, 26, 1, 0, 1, 25, 37
+37, #, 0, -1, 0, 0, 0, 25, 37
+
+Case 18:
+Input: AbaBa
+Longest palindromic substring: 3 aBa
+Total mirror hits: 2
+Total radius expansions: 6
+p array: 0 0 1 0 1 0 1 0 3 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, A, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, b, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+6, a, 0, -1, 0, 1, 1, 5, 7
+7, #, 0, -1, 0, 0, 0, 5, 7
+8, B, 0, -1, 0, 3, 3, 5, 11
+9, #, 1, 7, 0, 0, 0, 5, 11
+10, a, 1, 6, 1, 0, 1, 5, 11
+11, #, 0, -1, 0, 0, 0, 5, 11
+
+Case 19:
+Input: a\texttt{\string^}a
+Longest palindromic substring: 3 ttt
+Total mirror hits: 3
+Total radius expansions: 21
+p array: 0 0 1 0 1 0 1 0 1 0 1 0 1 2 3 2 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, \, 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 0, 0, 3, 5
+6, t, 0, -1, 0, 1, 1, 5, 7
+7, #, 0, -1, 0, 0, 0, 5, 7
+8, e, 0, -1, 0, 1, 1, 7, 9
+9, #, 0, -1, 0, 0, 0, 7, 9
+10, x, 0, -1, 0, 1, 1, 9, 11
+11, #, 0, -1, 0, 0, 0, 9, 11
+12, t, 0, -1, 0, 1, 1, 11, 13
+13, #, 0, -1, 0, 2, 2, 11, 15
+14, t, 1, 12, 1, 2, 3, 11, 17
+15, #, 1, 13, 2, 0, 2, 11, 17
+16, t, 1, 12, 1, 0, 1, 11, 17
+17, #, 0, -1, 0, 0, 0, 11, 17
+18, {, 0, -1, 0, 1, 1, 17, 19
+19, #, 0, -1, 0, 0, 0, 17, 19
+20, \, 0, -1, 0, 1, 1, 19, 21
+21, #, 0, -1, 0, 0, 0, 19, 21
+22, s, 0, -1, 0, 1, 1, 21, 23
+23, #, 0, -1, 0, 0, 0, 21, 23
+24, t, 0, -1, 0, 1, 1, 23, 25
+25, #, 0, -1, 0, 0, 0, 23, 25
+26, r, 0, -1, 0, 1, 1, 25, 27
+27, #, 0, -1, 0, 0, 0, 25, 27
+28, i, 0, -1, 0, 1, 1, 27, 29
+29, #, 0, -1, 0, 0, 0, 27, 29
+30, n, 0, -1, 0, 1, 1, 29, 31
+31, #, 0, -1, 0, 0, 0, 29, 31
+32, g, 0, -1, 0, 1, 1, 31, 33
+33, #, 0, -1, 0, 0, 0, 31, 33
+34, ^, 0, -1, 0, 1, 1, 33, 35
+35, #, 0, -1, 0, 0, 0, 33, 35
+36, }, 0, -1, 0, 1, 1, 35, 37
+37, #, 0, -1, 0, 0, 0, 35, 37
+38, a, 0, -1, 0, 1, 1, 37, 39
+39, #, 0, -1, 0, 0, 0, 37, 39
+
+Case 20:
+Input: a...a
+Longest palindromic substring: 5 a...a
+Total mirror hits: 5
+Total radius expansions: 8
+p array: 0 0 1 0 1 2 5 2 1 0 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 0, 0, 1, 3
+4, ., 0, -1, 0, 1, 1, 3, 5
+5, #, 0, -1, 0, 2, 2, 3, 7
+6, ., 1, 4, 1, 4, 5, 1, 11
+7, #, 1, 5, 2, 0, 2, 1, 11
+8, ., 1, 4, 1, 0, 1, 1, 11
+9, #, 1, 3, 0, 0, 0, 1, 11
+10, a, 1, 2, 1, 0, 1, 1, 11
+11, #, 0, -1, 0, 0, 0, 1, 11
+
+Case 21:
+Input: aaaaaaaaaa
+Longest palindromic substring: 10 aaaaaaaaaa
+Total mirror hits: 17
+Total radius expansions: 19
+p array: 0 0 1 2 3 4 5 6 7 8 9 10 9 8 7 6 5 4 3 2 1 0 0
+Instrumentation matrix (idx, char, mirrorUsed, mirrorIdx, initRadius, expansions, finalRadius, windowL, windowR):
+1, #, 0, -1, 0, 0, 0, 1, 1
+2, a, 0, -1, 0, 1, 1, 1, 3
+3, #, 0, -1, 0, 2, 2, 1, 5
+4, a, 1, 2, 1, 2, 3, 1, 7
+5, #, 1, 3, 2, 2, 4, 1, 9
+6, a, 1, 4, 3, 2, 5, 1, 11
+7, #, 1, 5, 4, 2, 6, 1, 13
+8, a, 1, 6, 5, 2, 7, 1, 15
+9, #, 1, 7, 6, 2, 8, 1, 17
+10, a, 1, 8, 7, 2, 9, 1, 19
+11, #, 1, 9, 8, 2, 10, 1, 21
+12, a, 1, 10, 9, 0, 9, 1, 21
+13, #, 1, 9, 8, 0, 8, 1, 21
+14, a, 1, 8, 7, 0, 7, 1, 21
+15, #, 1, 7, 6, 0, 6, 1, 21
+16, a, 1, 6, 5, 0, 5, 1, 21
+17, #, 1, 5, 4, 0, 4, 1, 21
+18, a, 1, 4, 3, 0, 3, 1, 21
+19, #, 1, 3, 2, 0, 2, 1, 21
+20, a, 1, 2, 1, 0, 1, 1, 21
+21, #, 0, -1, 0, 0, 0, 1, 21
+

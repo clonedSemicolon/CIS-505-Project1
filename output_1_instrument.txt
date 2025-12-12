@@ -1,0 +1,418 @@
+Case 1:
+Input: 
+Longest palindromic substring: 0 
+Total comparisons - success: 0, failure: 0
+Center instrumentation (index, type, success, failure, bestLen, span):
+
+Case 2:
+Input: a
+Longest palindromic substring: 1 a
+Total comparisons - success: 1, failure: 2
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+
+Case 3:
+Input: ab
+Longest palindromic substring: 1 a
+Total comparisons - success: 2, failure: 4
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+
+Case 4:
+Input: aa
+Longest palindromic substring: 2 aa
+Total comparisons - success: 3, failure: 4
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 1, 1, 2, 0-1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+
+Case 5:
+Input: aba
+Longest palindromic substring: 3 aba
+Total comparisons - success: 4, failure: 6
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 2, 1, 3, 0-2
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+
+Case 6:
+Input: abba
+Longest palindromic substring: 4 abba
+Total comparisons - success: 6, failure: 8
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 2, 1, 4, 0-3
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+
+Case 7:
+Input: abcde
+Longest palindromic substring: 1 a
+Total comparisons - success: 5, failure: 10
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 0, 1, 0, 0--1
+
+Case 8:
+Input: aaaa
+Longest palindromic substring: 4 aaaa
+Total comparisons - success: 10, failure: 8
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 1, 1, 2, 0-1
+1, odd, 2, 1, 3, 0-2
+1, even, 2, 1, 4, 0-3
+2, odd, 2, 1, 3, 1-3
+2, even, 1, 1, 2, 2-3
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+
+Case 9:
+Input: racecar
+Longest palindromic substring: 7 racecar
+Total comparisons - success: 10, failure: 14
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 4, 1, 7, 0-6
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 0, 1, 0, 0--1
+5, odd, 1, 1, 1, 5-5
+5, even, 0, 1, 0, 0--1
+6, odd, 1, 1, 1, 6-6
+6, even, 0, 1, 0, 0--1
+
+Case 10:
+Input: cabbae
+Longest palindromic substring: 4 abba
+Total comparisons - success: 8, failure: 12
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 2, 1, 4, 1-4
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 0, 1, 0, 0--1
+5, odd, 1, 1, 1, 5-5
+5, even, 0, 1, 0, 0--1
+
+Case 11:
+Input: babad
+Longest palindromic substring: 3 bab
+Total comparisons - success: 7, failure: 10
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 2, 1, 3, 0-2
+1, even, 0, 1, 0, 0--1
+2, odd, 2, 1, 3, 1-3
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 0, 1, 0, 0--1
+
+Case 12:
+Input: cbbd
+Longest palindromic substring: 2 bb
+Total comparisons - success: 5, failure: 8
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 1, 1, 2, 1-2
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+
+Case 13:
+Input: abacdfgdcaba
+Longest palindromic substring: 3 aba
+Total comparisons - success: 14, failure: 24
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 2, 1, 3, 0-2
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 0, 1, 0, 0--1
+5, odd, 1, 1, 1, 5-5
+5, even, 0, 1, 0, 0--1
+6, odd, 1, 1, 1, 6-6
+6, even, 0, 1, 0, 0--1
+7, odd, 1, 1, 1, 7-7
+7, even, 0, 1, 0, 0--1
+8, odd, 1, 1, 1, 8-8
+8, even, 0, 1, 0, 0--1
+9, odd, 1, 1, 1, 9-9
+9, even, 0, 1, 0, 0--1
+10, odd, 2, 1, 3, 9-11
+10, even, 0, 1, 0, 0--1
+11, odd, 1, 1, 1, 11-11
+11, even, 0, 1, 0, 0--1
+
+Case 14:
+Input: forgeeksskeegfor
+Longest palindromic substring: 10 geeksskeeg
+Total comparisons - success: 23, failure: 32
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 1, 1, 2, 4-5
+5, odd, 1, 1, 1, 5-5
+5, even, 0, 1, 0, 0--1
+6, odd, 1, 1, 1, 6-6
+6, even, 0, 1, 0, 0--1
+7, odd, 1, 1, 1, 7-7
+7, even, 5, 1, 10, 3-12
+8, odd, 1, 1, 1, 8-8
+8, even, 0, 1, 0, 0--1
+9, odd, 1, 1, 1, 9-9
+9, even, 0, 1, 0, 0--1
+10, odd, 1, 1, 1, 10-10
+10, even, 1, 1, 2, 10-11
+11, odd, 1, 1, 1, 11-11
+11, even, 0, 1, 0, 0--1
+12, odd, 1, 1, 1, 12-12
+12, even, 0, 1, 0, 0--1
+13, odd, 1, 1, 1, 13-13
+13, even, 0, 1, 0, 0--1
+14, odd, 1, 1, 1, 14-14
+14, even, 0, 1, 0, 0--1
+15, odd, 1, 1, 1, 15-15
+15, even, 0, 1, 0, 0--1
+
+Case 15:
+Input: abcdedcxy
+Longest palindromic substring: 5 cdedc
+Total comparisons - success: 11, failure: 18
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 3, 1, 5, 2-6
+4, even, 0, 1, 0, 0--1
+5, odd, 1, 1, 1, 5-5
+5, even, 0, 1, 0, 0--1
+6, odd, 1, 1, 1, 6-6
+6, even, 0, 1, 0, 0--1
+7, odd, 1, 1, 1, 7-7
+7, even, 0, 1, 0, 0--1
+8, odd, 1, 1, 1, 8-8
+8, even, 0, 1, 0, 0--1
+
+Case 16:
+Input: xycdedcba
+Longest palindromic substring: 5 cdedc
+Total comparisons - success: 11, failure: 18
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 3, 1, 5, 2-6
+4, even, 0, 1, 0, 0--1
+5, odd, 1, 1, 1, 5-5
+5, even, 0, 1, 0, 0--1
+6, odd, 1, 1, 1, 6-6
+6, even, 0, 1, 0, 0--1
+7, odd, 1, 1, 1, 7-7
+7, even, 0, 1, 0, 0--1
+8, odd, 1, 1, 1, 8-8
+8, even, 0, 1, 0, 0--1
+
+Case 17:
+Input: abcba\;xyz\;abccba
+Longest palindromic substring: 6 abccba
+Total comparisons - success: 23, failure: 36
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+2, odd, 3, 1, 5, 0-4
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 0, 1, 0, 0--1
+5, odd, 1, 1, 1, 5-5
+5, even, 0, 1, 0, 0--1
+6, odd, 1, 1, 1, 6-6
+6, even, 0, 1, 0, 0--1
+7, odd, 1, 1, 1, 7-7
+7, even, 0, 1, 0, 0--1
+8, odd, 1, 1, 1, 8-8
+8, even, 0, 1, 0, 0--1
+9, odd, 1, 1, 1, 9-9
+9, even, 0, 1, 0, 0--1
+10, odd, 1, 1, 1, 10-10
+10, even, 0, 1, 0, 0--1
+11, odd, 1, 1, 1, 11-11
+11, even, 0, 1, 0, 0--1
+12, odd, 1, 1, 1, 12-12
+12, even, 0, 1, 0, 0--1
+13, odd, 1, 1, 1, 13-13
+13, even, 0, 1, 0, 0--1
+14, odd, 1, 1, 1, 14-14
+14, even, 3, 1, 6, 12-17
+15, odd, 1, 1, 1, 15-15
+15, even, 0, 1, 0, 0--1
+16, odd, 1, 1, 1, 16-16
+16, even, 0, 1, 0, 0--1
+17, odd, 1, 1, 1, 17-17
+17, even, 0, 1, 0, 0--1
+
+Case 18:
+Input: AbaBa
+Longest palindromic substring: 3 aBa
+Total comparisons - success: 6, failure: 10
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 2, 1, 3, 2-4
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 0, 1, 0, 0--1
+
+Case 19:
+Input: a\texttt{\string^}a
+Longest palindromic substring: 3 ttt
+Total comparisons - success: 22, failure: 38
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 0, 1, 0, 0--1
+2, odd, 1, 1, 1, 2-2
+2, even, 0, 1, 0, 0--1
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 0, 1, 0, 0--1
+5, odd, 1, 1, 1, 5-5
+5, even, 1, 1, 2, 5-6
+6, odd, 2, 1, 3, 5-7
+6, even, 1, 1, 2, 6-7
+7, odd, 1, 1, 1, 7-7
+7, even, 0, 1, 0, 0--1
+8, odd, 1, 1, 1, 8-8
+8, even, 0, 1, 0, 0--1
+9, odd, 1, 1, 1, 9-9
+9, even, 0, 1, 0, 0--1
+10, odd, 1, 1, 1, 10-10
+10, even, 0, 1, 0, 0--1
+11, odd, 1, 1, 1, 11-11
+11, even, 0, 1, 0, 0--1
+12, odd, 1, 1, 1, 12-12
+12, even, 0, 1, 0, 0--1
+13, odd, 1, 1, 1, 13-13
+13, even, 0, 1, 0, 0--1
+14, odd, 1, 1, 1, 14-14
+14, even, 0, 1, 0, 0--1
+15, odd, 1, 1, 1, 15-15
+15, even, 0, 1, 0, 0--1
+16, odd, 1, 1, 1, 16-16
+16, even, 0, 1, 0, 0--1
+17, odd, 1, 1, 1, 17-17
+17, even, 0, 1, 0, 0--1
+18, odd, 1, 1, 1, 18-18
+18, even, 0, 1, 0, 0--1
+
+Case 20:
+Input: a...a
+Longest palindromic substring: 5 a...a
+Total comparisons - success: 9, failure: 10
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 0, 1, 0, 0--1
+1, odd, 1, 1, 1, 1-1
+1, even, 1, 1, 2, 1-2
+2, odd, 3, 1, 5, 0-4
+2, even, 1, 1, 2, 2-3
+3, odd, 1, 1, 1, 3-3
+3, even, 0, 1, 0, 0--1
+4, odd, 1, 1, 1, 4-4
+4, even, 0, 1, 0, 0--1
+
+Case 21:
+Input: aaaaaaaaaa
+Longest palindromic substring: 10 aaaaaaaaaa
+Total comparisons - success: 55, failure: 20
+Center instrumentation (index, type, success, failure, bestLen, span):
+0, odd, 1, 1, 1, 0-0
+0, even, 1, 1, 2, 0-1
+1, odd, 2, 1, 3, 0-2
+1, even, 2, 1, 4, 0-3
+2, odd, 3, 1, 5, 0-4
+2, even, 3, 1, 6, 0-5
+3, odd, 4, 1, 7, 0-6
+3, even, 4, 1, 8, 0-7
+4, odd, 5, 1, 9, 0-8
+4, even, 5, 1, 10, 0-9
+5, odd, 5, 1, 9, 1-9
+5, even, 4, 1, 8, 2-9
+6, odd, 4, 1, 7, 3-9
+6, even, 3, 1, 6, 4-9
+7, odd, 3, 1, 5, 5-9
+7, even, 2, 1, 4, 6-9
+8, odd, 2, 1, 3, 7-9
+8, even, 1, 1, 2, 8-9
+9, odd, 1, 1, 1, 9-9
+9, even, 0, 1, 0, 0--1
+

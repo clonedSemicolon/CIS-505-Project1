@@ -1,0 +1,100 @@
+Case 1:
+Input: 
+Time taken: 2900 nanoseconds
+Longest palindromic substring: 0  2900 nanoseconds
+
+Case 2:
+Input: a
+Time taken: 700 nanoseconds
+Longest palindromic substring: 1 a 700 nanoseconds
+
+Case 3:
+Input: ab
+Time taken: 700 nanoseconds
+Longest palindromic substring: 1 a 700 nanoseconds
+
+Case 4:
+Input: aa
+Time taken: 1000 nanoseconds
+Longest palindromic substring: 2 aa 1000 nanoseconds
+
+Case 5:
+Input: aba
+Time taken: 700 nanoseconds
+Longest palindromic substring: 3 aba 700 nanoseconds
+
+Case 6:
+Input: abba
+Time taken: 800 nanoseconds
+Longest palindromic substring: 4 abba 800 nanoseconds
+
+Case 7:
+Input: abcde
+Time taken: 700 nanoseconds
+Longest palindromic substring: 1 a 700 nanoseconds
+
+Case 8:
+Input: aaaa
+Time taken: 600 nanoseconds
+Longest palindromic substring: 4 aaaa 600 nanoseconds
+
+Case 9:
+Input: racecar
+Time taken: 700 nanoseconds
+Longest palindromic substring: 7 racecar 700 nanoseconds
+
+Case 10:
+Input: cabbae
+Time taken: 500 nanoseconds
+Longest palindromic substring: 4 abba 500 nanoseconds
+
+Case 11:
+Input: babad
+Time taken: 400 nanoseconds
+Longest palindromic substring: 3 bab 400 nanoseconds
+
+Case 12:
+Input: cbbd
+Time taken: 400 nanoseconds
+Longest palindromic substring: 2 bb 400 nanoseconds
+
+Case 13:
+Input: abacdfgdcaba
+Time taken: 700 nanoseconds
+Longest palindromic substring: 3 aba 700 nanoseconds
+
+Case 14:
+Input: abcdedcxy
+Time taken: 600 nanoseconds
+Longest palindromic substring: 5 cdedc 600 nanoseconds
+
+Case 15:
+Input: xycdedcba
+Time taken: 600 nanoseconds
+Longest palindromic substring: 5 cdedc 600 nanoseconds
+
+Case 16:
+Input: abcba\;xyz\;abccba
+Time taken: 1700 nanoseconds
+Longest palindromic substring: 6 abccba 1700 nanoseconds
+
+Case 17:
+Input: AbaBa
+Time taken: 400 nanoseconds
+Longest palindromic substring: 3 aBa 400 nanoseconds
+
+Case 18:
+Input: a\texttt{\string^}a
+Time taken: 1400 nanoseconds
+Longest palindromic substring: 3 ttt 1400 nanoseconds
+
+Case 19:
+Input: a...a
+Time taken: 500 nanoseconds
+Longest palindromic substring: 5 a...a 500 nanoseconds
+
+Case 20:
+Input: aaaaaaaaaa
+Time taken: 1400 nanoseconds
+Longest palindromic substring: 10 aaaaaaaaaa 1400 nanoseconds
+

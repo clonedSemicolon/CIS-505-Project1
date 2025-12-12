@@ -1,0 +1,84 @@
+Case 1:
+Input: 
+Longest palindromic substring: 
+
+Case 2:
+Input: a
+Longest palindromic substring: a
+
+Case 3:
+Input: ab
+Longest palindromic substring: a
+
+Case 4:
+Input: aa
+Longest palindromic substring: aa
+
+Case 5:
+Input: aba
+Longest palindromic substring: aba
+
+Case 6:
+Input: abba
+Longest palindromic substring: abba
+
+Case 7:
+Input: abcde
+Longest palindromic substring: a
+
+Case 8:
+Input: aaaa
+Longest palindromic substring: aaaa
+
+Case 9:
+Input: racecar
+Longest palindromic substring: racecar
+
+Case 10:
+Input: cabbae
+Longest palindromic substring: abba
+
+Case 11:
+Input: babad
+Longest palindromic substring: bab
+
+Case 12:
+Input: cbbd
+Longest palindromic substring: bb
+
+Case 13:
+Input: abacdfgdcaba
+Longest palindromic substring: aba
+
+Case 14:
+Input: forgeeksskeegfor
+Longest palindromic substring: geeksskeeg
+
+Case 15:
+Input: abcdedcxy
+Longest palindromic substring: cdedc
+
+Case 16:
+Input: xycdedcba
+Longest palindromic substring: cdedc
+
+Case 17:
+Input: abcba\;xyz\;abccba
+Longest palindromic substring: abccba
+
+Case 18:
+Input: AbaBa
+Longest palindromic substring: aBa
+
+Case 19:
+Input: a\texttt{\string^}a
+Longest palindromic substring: ttt
+
+Case 20:
+Input: a...a
+Longest palindromic substring: a...a
+
+Case 21:
+Input: aaaaaaaaaa
+Longest palindromic substring: aaaaaaaaaa
+
